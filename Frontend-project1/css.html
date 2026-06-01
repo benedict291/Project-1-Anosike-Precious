@@ -1,0 +1,219 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CSS Learning Hub | SkillHub</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">SkillHub</a>
+      <nav class="nav" aria-label="Main Navigation">
+        <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+          <li><a href="python.html">Python</a></li>
+          <li><a href="git.html">Git</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">☀️</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="section-title">
+          <span class="card-title"><span class="icon">🎨</span><span>CSS Styling</span></span>
+        </div>
+        <h1>Turn structure into visually polished interfaces.</h1>
+        <p>CSS brings style, layout, and responsive behavior to HTML. Master selectors, grids, and custom properties for flexible design systems.</p>
+        <div class="hero-actions">
+          <a class="button-link primary" href="#overview">Start Styling</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="section-title">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-copy">Cascading Style Sheets control the visual presentation of web pages. CSS defines typography, spacing, responsive grids, animations, and theming. Strong CSS skills help you craft interfaces that look polished on any device.</p>
+    </section>
+
+    <section class="section" id="concepts">
+      <div class="section-title">
+        <h2>Core Concepts</h2>
+      </div>
+      <div class="concepts-grid">
+        <article class="concept-card">
+          <h3>Selectors</h3>
+          <p>Match elements using classes, IDs, attributes, pseudo-classes, and combinators.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Box Model</h3>
+          <p>Manage layout with margin, border, padding, and content sizing.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Flexbox</h3>
+          <p>Build responsive rows and columns with flexible alignment and spacing.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Grid Layout</h3>
+          <p>Create two-dimensional layouts with rows, columns, and template areas.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Custom Properties</h3>
+          <p>Use CSS variables for consistent colors, spacing, and theme switching.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Animations</h3>
+          <p>Add motion with transitions, keyframes, and 3D transforms.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="roadmap">
+      <div class="section-title">
+        <h2>Learning Roadmap</h2>
+      </div>
+      <div class="roadmap-grid">
+        <div class="roadmap-step" data-stage="Beginner">
+          <h3>Style text and colors</h3>
+          <p>Learn typography, font properties, color systems, and basic layout.</p>
+        </div>
+        <div class="roadmap-step" data-stage="Intermediate">
+          <h3>Build responsive layouts</h3>
+          <p>Work with Flexbox and CSS Grid to create adaptive page structures.</p>
+        </div>
+        <div class="roadmap-step" data-stage="Advanced">
+          <h3>Implement design systems</h3>
+          <p>Create theme variables, responsive utilities, and animation patterns.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="progress">
+      <div class="section-title">
+        <h2>Skill Progress</h2>
+      </div>
+      <div class="section-grid">
+        <div class="progress-item">
+          <h3>Layout confidence</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="88%"></div></div>
+          </div>
+        </div>
+        <div class="progress-item">
+          <h3>Responsive design</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="82%"></div></div>
+          </div>
+        </div>
+        <div class="progress-item">
+          <h3>Design system</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="76%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-title">
+        <h2>Tools & Resources</h2>
+      </div>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <h3>CSS Tricks</h3>
+          <p>Explore real-world patterns and modern layout techniques.</p>
+          <a href="https://css-tricks.com/" target="_blank" rel="noopener">Learn more</a>
+        </article>
+        <article class="resource-card">
+          <h3>MDN CSS Reference</h3>
+          <p>Official documentation for every CSS property and selector.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noopener">Browse docs</a>
+        </article>
+        <article class="resource-card">
+          <h3>Chrome DevTools</h3>
+          <p>Inspect CSS rules, experiment with styles, and debug layouts live.</p>
+          <a href="https://developer.chrome.com/docs/devtools/" target="_blank" rel="noopener">Open tools</a>
+        </article>
+        <article class="resource-card">
+          <h3>CodePen</h3>
+          <p>Prototype visual patterns quickly in the browser.</p>
+          <a href="https://codepen.io/" target="_blank" rel="noopener">Start coding</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="example">
+      <div class="section-title">
+        <h2>Code Snippet</h2>
+      </div>
+      <div class="code-block">
+        <span class="line"><span class="code-comment">/* Responsive grid layout */</span></span>
+        <span class="line"><span class="code-keyword">.card-grid</span> <span class="code-keyword">{</span></span>
+        <span class="line">  <span class="code-attr">display</span>: <span class="code-string">grid</span>;</span>
+        <span class="line">  <span class="code-attr">grid-template-columns</span>: <span class="code-string">repeat(auto-fit, minmax(240px, 1fr))</span>;</span>
+        <span class="line">  <span class="code-attr">gap</span>: <span class="code-string">1.5rem</span>;</span>
+        <span class="line"><span class="code-keyword">}</span></span>
+        <span class="line"></span>
+        <span class="line"><span class="code-keyword">.hero</span> <span class="code-keyword">{</span></span>
+        <span class="line">  <span class="code-attr">background</span>: <span class="code-string">linear-gradient(135deg, rgba(79,147,255,0.12), transparent)</span>;</span>
+        <span class="line">  <span class="code-attr">border-radius</span>: <span class="code-string">24px</span>;</span>
+        <span class="line"><span class="code-keyword">}</span></span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-title">
+        <h2>Practice Projects</h2>
+      </div>
+      <ul class="practice-list">
+        <li class="project-card">
+          <h3>Responsive dashboard</h3>
+          <span class="difficulty-badge">Intermediate</span>
+          <p>Build grid cards, responsive nav, and a settings sidebar with CSS Grid.</p>
+        </li>
+        <li class="project-card">
+          <h3>Animated landing page</h3>
+          <span class="difficulty-badge">Advanced</span>
+          <p>Use keyframes, transitions, and custom properties to create motion-rich UI.</p>
+        </li>
+        <li class="project-card">
+          <h3>Theme switcher</h3>
+          <span class="difficulty-badge">Beginner</span>
+          <p>Create a light/dark theme toggle using CSS variables and transitions.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="section-title">
+        <h2>CSS Quiz</h2>
+      </div>
+      <div id="quiz-container"></div>
+      <div class="quiz-actions">
+        <button id="submit-quiz" class="btn primary">Submit Answers</button>
+      </div>
+      <div id="quiz-result"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SkillHub. Designed for learner-focused development.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>

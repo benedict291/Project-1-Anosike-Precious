@@ -1,0 +1,215 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JavaScript Learning Hub | SkillHub</title>
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html">SkillHub</a>
+      <nav class="nav" aria-label="Main Navigation">
+        <button id="menu-toggle" aria-expanded="false" aria-controls="nav-list">Menu</button>
+        <ul class="nav-list" id="nav-list">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="html.html">HTML</a></li>
+          <li><a href="css.html">CSS</a></li>
+          <li><a href="javascript.html">JavaScript</a></li>
+          <li><a href="python.html">Python</a></li>
+          <li><a href="git.html">Git</a></li>
+        </ul>
+      </nav>
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle dark mode">☀️</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero" id="hero">
+      <div class="hero-copy">
+        <div class="section-title">
+          <span class="card-title"><span class="icon">⚡</span><span>JavaScript</span></span>
+        </div>
+        <h1>Build interactive experiences with the web’s programming language.</h1>
+        <p>JavaScript enables dynamic behavior, event handling, DOM updates, and data-driven interfaces in every modern web application.</p>
+        <div class="hero-actions">
+          <a class="button-link primary" href="#overview">Start Coding</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overview">
+      <div class="section-title">
+        <h2>Overview</h2>
+      </div>
+      <p class="section-copy">JavaScript is the programming language that brings web pages to life. It is used for interactive forms, animations, data validation, API requests, and building single-page applications. Understanding JS is essential for modern frontend development and progressive web experiences.</p>
+    </section>
+
+    <section class="section" id="concepts">
+      <div class="section-title">
+        <h2>Core Concepts</h2>
+      </div>
+      <div class="concepts-grid">
+        <article class="concept-card">
+          <h3>Variables & Scope</h3>
+          <p>Declare values using <code>const</code>, <code>let</code>, and <code>var</code>, and manage block scope.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Functions</h3>
+          <p>Create reusable logic with functions, arrow functions, and callback patterns.</p>
+        </article>
+        <article class="concept-card">
+          <h3>DOM Manipulation</h3>
+          <p>Select elements, update content, and respond to user actions in real time.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Events</h3>
+          <p>Listen for clicks, input, scroll, and custom events to drive interactivity.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Asynchronous Code</h3>
+          <p>Handle promises, async/await, and fetch network data smoothly.</p>
+        </article>
+        <article class="concept-card">
+          <h3>Data Structures</h3>
+          <p>Work with arrays, objects, maps, and destructuring for cleaner logic.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="roadmap">
+      <div class="section-title">
+        <h2>Learning Roadmap</h2>
+      </div>
+      <div class="roadmap-grid">
+        <div class="roadmap-step" data-stage="Beginner">
+          <h3>Master basics</h3>
+          <p>Write functions, work with variables, and build simple interactions.</p>
+        </div>
+        <div class="roadmap-step" data-stage="Intermediate">
+          <h3>Manipulate the DOM</h3>
+          <p>Update page content dynamically and respond to user actions.</p>
+        </div>
+        <div class="roadmap-step" data-stage="Advanced">
+          <h3>Async patterns</h3>
+          <p>Use fetch, promises, and async functions to work with real-world data.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section progress-section" id="progress">
+      <div class="section-title">
+        <h2>Skill Progress</h2>
+      </div>
+      <div class="section-grid">
+        <div class="progress-item">
+          <h3>DOM fluency</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="90%"></div></div>
+          </div>
+        </div>
+        <div class="progress-item">
+          <h3>Asynchronous logic</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="80%"></div></div>
+          </div>
+        </div>
+        <div class="progress-item">
+          <h3>Event handling</h3>
+          <div class="progress-wrapper">
+            <div class="progress-track"><div class="progress-bar-fill" data-target="84%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="tools">
+      <div class="section-title">
+        <h2>Tools & Resources</h2>
+      </div>
+      <div class="resource-grid">
+        <article class="resource-card">
+          <h3>JavaScript.info</h3>
+          <p>Comprehensive tutorials on core language concepts and browser APIs.</p>
+          <a href="https://javascript.info/" target="_blank" rel="noopener">Read tutorials</a>
+        </article>
+        <article class="resource-card">
+          <h3>ESLint</h3>
+          <p>Lint your code to catch mistakes and follow consistent JavaScript style.</p>
+          <a href="https://eslint.org/" target="_blank" rel="noopener">Learn ESLint</a>
+        </article>
+        <article class="resource-card">
+          <h3>MDN JavaScript</h3>
+          <p>Official docs on syntax, built-in objects, and browser integration.</p>
+          <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noopener">Explore MDN</a>
+        </article>
+        <article class="resource-card">
+          <h3>CodeSandbox</h3>
+          <p>Prototype JavaScript examples instantly in the browser with live reload.</p>
+          <a href="https://codesandbox.io/" target="_blank" rel="noopener">Try sandbox</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="example">
+      <div class="section-title">
+        <h2>Code Snippet</h2>
+      </div>
+      <div class="code-block">
+        <span class="line"><span class="code-comment">// Toggle a section when a button is clicked</span></span>
+        <span class="line"><span class="code-keyword">const</span> button = <span class="code-keyword">document</span>.querySelector(<span class="code-string">'.toggle-btn'</span>);</span>
+        <span class="line"><span class="code-keyword">const</span> content = <span class="code-keyword">document</span>.querySelector(<span class="code-string">'.content-panel'</span>);</span>
+        <span class="line"></span>
+        <span class="line">button.addEventListener(<span class="code-string">'click'</span>, () <span class="code-keyword">=&gt;</span> {</span>
+        <span class="line">  content.classList.toggle(<span class="code-string">'active'</span>);</span>
+        <span class="line">});</span>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="section-title">
+        <h2>Practice Projects</h2>
+      </div>
+      <ul class="practice-list">
+        <li class="project-card">
+          <h3>Interactive quiz app</h3>
+          <span class="difficulty-badge">Intermediate</span>
+          <p>Use JavaScript to render questions, capture answers, and display scores.</p>
+        </li>
+        <li class="project-card">
+          <h3>API-powered dashboard</h3>
+          <span class="difficulty-badge">Advanced</span>
+          <p>Fetch live data and render charts or cards in a responsive interface.</p>
+        </li>
+        <li class="project-card">
+          <h3>DOM utility library</h3>
+          <span class="difficulty-badge">Beginner</span>
+          <p>Write functions for selecting elements, toggling classes, and handling events.</p>
+        </li>
+      </ul>
+    </section>
+
+    <section class="section" id="quiz">
+      <div class="section-title">
+        <h2>JavaScript Quiz</h2>
+      </div>
+      <div id="quiz-container"></div>
+      <div class="quiz-actions">
+        <button id="submit-quiz" class="btn primary">Submit Answers</button>
+      </div>
+      <div id="quiz-result"></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; 2026 SkillHub. Designed for learner-focused development.</p>
+    </div>
+  </footer>
+
+  <button class="scroll-top" id="scroll-top" aria-label="Scroll to top">↑</button>
+  <script src="js/main.js"></script>
+</body>
+</html>
